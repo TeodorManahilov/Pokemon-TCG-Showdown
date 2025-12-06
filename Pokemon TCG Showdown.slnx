@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Pokemon TCG Showdown/Pokemon TCG Showdown.vcxproj" Id="b9444823-c1db-4ad3-bdc4-923838b7317d" />
+</Solution>
